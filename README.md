@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Betelgeuse! 👋 
 
-<!--
-**betelgeuse-tools/betelgeuse-tools** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **SecOps & Automation Engineer** focused on building robust tools, infrastructure automation, and CTI scripts.
 
-Here are some ideas to get you started:
+## 🛠️ What I Do
+*   **Security & Forensics**: Developing high-performance tools for metadata analysis, cryptographic protocol verification, and secure data curation.
+*   **Infrastructure Automation**: Writing advanced PowerShell and Python scripts to audit Active Directory environments, mail domain compliance, and system deployments.
+*   **Local Architectures**: Building and optimizing local network storage architectures and smart-home open-source integrations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech Stack & Tools
+*   **Languages**: Python, PowerShell, Bash, Go
+*   **Core Focus**: Digital Forensics, Active Directory Security, Web/Protocol Auditing, OSINT Frameworks
+*   **Environments**: Windows, Linux, Internet
+
+---
+*"Automate the boring stuff"*
